@@ -1,0 +1,65 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Product Details</title>
+    <link rel="stylesheet" href="css/register.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <h2 class="brand">E-Shopper</h2>
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="cart.html" id="cartBtn" class="cart-link" aria-label="Cart">
+                    <svg class="icon-cart" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="9" cy="20" r="1"></circle>
+                        <circle cx="20" cy="20" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span id="cartCount" class="cart-count">0</span>
+                </a>
+                <div id="loginRegisterContainer" class="auth-container">
+                    <a href="login.html" class="auth-btn login-btn">Login</a>
+                    <a href="register.html" class="auth-btn register-btn">Register</a>
+                </div>
+                <span id="userGreeting" class="greeting">Hi, Guest</span>
+                <button id="logoutBtn" class="logout-btn">Logout</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content product-page">
+        <div class="product-detail">
+            <div class="product-media">
+                <img id="productImage" src="" alt="product image">
+            </div>
+            <div class="product-info">
+                <h1 id="productTitle"></h1>
+                <div id="productCategory" class="product-meta"></div>
+                <div id="productPrice" class="product-price"></div>
+                <p id="productDescription"></p>
+                <div class="product-actions">
+                    <label>Size: <select id="selectSize"><option>S</option><option>M</option><option>L</option></select></label>
+                    <button id="addToCart" class="btn-submit">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>© 2026 My Shop</p>
+            <button id="toTop" class="to-top">↑</button>
+        </div>
+    </footer>
+
+    <script type="module" src="js/product.js"></script>
+</body>
+</html>
